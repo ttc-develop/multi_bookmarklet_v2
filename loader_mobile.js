@@ -14,7 +14,7 @@
      달리 이 API는 쿼리스트링으로 캐시 키가 갈리는 것으로 보여(일반적인
      CDN 동작), "?_=timestamp"를 붙여 매번 다른 URL로 만들어 우회한다. */
   var repo = 'ttc-develop/multi_bookmarklet_v2';
-  var file = 'combined_mobile.js';
+  var file = 'mobile.js';
   fetch('https://api.github.com/repos/' + repo + '/commits/main?_=' + Date.now(), { cache: 'no-store' })
     .then(function (r) {
       if (!r.ok) throw new Error('커밋 조회 실패 HTTP ' + r.status);
